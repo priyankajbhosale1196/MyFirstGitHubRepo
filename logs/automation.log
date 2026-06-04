@@ -30,3 +30,7 @@
 2026-05-29 22:08:54 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
 2026-05-29 22:08:58 [main] INFO  pages.HomePage - Selected Option is: Option 2
 2026-05-29 22:08:58 [main] INFO  base.BaseTest - Chrome browser closed
+2026-06-04 22:42:05 [main] INFO  base.BaseTest - Chrome browser launched
+2026-06-04 22:42:18 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-06-04 22:42:22 [main] INFO  pages.HomePage - Selected Option is: Option 2
+2026-06-04 22:42:22 [main] INFO  base.BaseTest - Chrome browser closed
