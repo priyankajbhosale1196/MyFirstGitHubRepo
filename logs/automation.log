@@ -1,0 +1,32 @@
+2026-05-24 14:27:24 [main] INFO  TestAmazon - current title: Amazon.com. Spend less. Smile more. current URL: https://www.amazon.com/
+2026-05-24 14:29:01 [main] INFO  TestAmazon - Page Title is Amazon.com. Spend less. Smile more.
+2026-05-24 14:29:01 [main] INFO  TestAmazon - current title: Amazon.com. Spend less. Smile more. current URL: https://www.amazon.com/
+2026-05-25 19:22:20 [main] INFO  TestAmazon - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 19:57:43 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 20:01:31 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 20:01:46 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 20:01:47 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 21:44:10 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 21:44:10 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 21:45:17 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 21:45:17 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 21:45:33 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 21:45:33 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 21:58:09 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 21:58:17 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 21:58:17 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 21:59:01 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 21:59:15 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 21:59:18 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 22:01:53 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 22:02:03 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 22:02:06 [main] INFO  pages.HomePage - Selected Option is: [[[[ChromeDriver: chrome on mac (6dd45ff961eb9d0fb5fe40e59ece3832)] -> xpath: //select[@id='dropdown']]] -> tag name: option]
+2026-05-29 22:02:06 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 22:05:17 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 22:05:26 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 22:05:29 [main] INFO  pages.HomePage - Selected Option is: [[[[ChromeDriver: chrome on mac (045b03464afffc318686ec0efb938b50)] -> xpath: //select[@id='dropdown']]] -> tag name: option]
+2026-05-29 22:05:29 [main] INFO  base.BaseTest - Chrome browser closed
+2026-05-29 22:08:45 [main] INFO  base.BaseTest - Chrome browser launched
+2026-05-29 22:08:54 [main] INFO  pages.HomePage - current title: The Internet current URL: https://the-internet.herokuapp.com/
+2026-05-29 22:08:58 [main] INFO  pages.HomePage - Selected Option is: Option 2
+2026-05-29 22:08:58 [main] INFO  base.BaseTest - Chrome browser closed
